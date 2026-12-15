@@ -1,7 +1,8 @@
-# French audio
+# International French audio
 
-Recordings bundled by the [French learning app](https://french.doctornova.net). The app pins a commit from this repository and checks it out at `assets/recordings` before building.
+New International French recordings for the [French learning app](https://french.doctornova.net)
+will be produced from scratch and published in this repository.
 
-- `alphabet.mp3` is the alphabet song.
-- `audio-starter/` holds the starter pack used for offline pronunciation.
-- `audition/` holds the voice samples used by audio quality checks.
+The previous alphabet song, starter pack, and audition samples now live in
+[Québec French Audio 2](https://github.com/mortal-dog/quebec-french-audio-2/tree/legacy-app-recordings-2026-12-15/recordings).
+The `bundled-audio-2026-12-15` tag remains available for builds of earlier app commits.
