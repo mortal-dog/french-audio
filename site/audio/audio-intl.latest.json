@@ -1,0 +1,38 @@
+{
+  "releaseVersion": 1,
+  "textKeyVersion": 1,
+  "voiceId": "intl",
+  "format": "OGG_OPUS",
+  "blob": "audio-intl.bin",
+  "totalBytes": 181629805,
+  "sha256": "907c58e7eaca508f0df69e30a7650cf82b17b7886b2734257234966cb9b75644",
+  "indexSha256": "6dcc86b6450988ee43dccdebdda3b19c7bf807151546224ebf13f4f1eae10a23",
+  "generations": [
+    {
+      "bytes": 181629805,
+      "sha256": "907c58e7eaca508f0df69e30a7650cf82b17b7886b2734257234966cb9b75644"
+    }
+  ],
+  "parts": [
+    {
+      "name": "audio-intl.bin.000",
+      "bytes": 47185920,
+      "sha256": "7e5deefb6b31fd560c2d202015e2da3dd71e1d8740500cd9c85bf96ec50a15cf"
+    },
+    {
+      "name": "audio-intl.bin.001",
+      "bytes": 47185920,
+      "sha256": "e407aafd668b1deaa34af14502bf66e102c0f05352ba34a5c2f0f35ba3c0e232"
+    },
+    {
+      "name": "audio-intl.bin.002",
+      "bytes": 47185920,
+      "sha256": "73237ed01fbeb8483d4ea47ec70dc2612913eda563acfc65f58f6e03b029d921"
+    },
+    {
+      "name": "audio-intl.bin.003",
+      "bytes": 40072045,
+      "sha256": "36da5598ff632aed4c80b9f537c6d1f5772ea051712d2cc9de416a85fd9ce5b3"
+    }
+  ]
+}
