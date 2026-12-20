@@ -1,0 +1,18 @@
+{
+  "model": "fr-FR-Chirp3-HD-Sadaltager",
+  "languageCode": "fr-FR",
+  "recordings": [
+    {
+      "text": "Louis",
+      "expectedIpa": "/lwi/",
+      "file": "Louis.opus",
+      "decision": "Owner selected Sadaltager for this word on 2026-12-19."
+    },
+    {
+      "text": "puits",
+      "expectedIpa": "/pɥi/",
+      "file": "puits.opus",
+      "decision": "Owner selected Sadaltager for this word on 2026-12-19."
+    }
+  ]
+}
