@@ -15,10 +15,10 @@
       "decision": "Owner selected Sadaltager for this word on 2026-12-19."
     },
     {
-      "text": "oui, moi, loin",
-      "expectedIpa": "/wi/ /mwa/ /lwɛ̃/",
-      "file": "oui-moi-loin.opus",
-      "decision": "Owner replaced Charon with Sadaltager for this IPA guide row on 2026-12-20."
+      "text": "loin, oui, moi",
+      "expectedIpa": "/lwɛ̃/ /wi/ /mwa/",
+      "file": "loin-oui-moi.opus",
+      "decision": "Owner requested the reordered IPA row with individually spoken words on 2026-12-20. Three Sadaltager takes (loin, Oui!, Moi!) joined with pauses."
     }
   ]
 }
