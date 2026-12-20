@@ -1,12 +1,5 @@
 {
   "model": "fr-FR-Chirp3-HD-Charon",
   "languageCode": "fr-FR",
-  "recordings": [
-    {
-      "text": "oui, moi, loin",
-      "expectedIpa": "/wi/ /mwa/ /lwɛ̃/",
-      "file": "oui-moi-loin.opus",
-      "decision": "Owner selected Charon for the revised IPA guide /w/ example on 2026-12-20."
-    }
-  ]
+  "recordings": []
 }

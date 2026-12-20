@@ -13,6 +13,12 @@
       "expectedIpa": "/pɥi/",
       "file": "puits.opus",
       "decision": "Owner selected Sadaltager for this word on 2026-12-19."
+    },
+    {
+      "text": "oui, moi, loin",
+      "expectedIpa": "/wi/ /mwa/ /lwɛ̃/",
+      "file": "oui-moi-loin.opus",
+      "decision": "Owner replaced Charon with Sadaltager for this IPA guide row on 2026-12-20."
     }
   ]
 }
