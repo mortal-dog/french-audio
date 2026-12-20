@@ -1,0 +1,10 @@
+{
+  "voice": "Marcel - Warm, Soft and Intimate",
+  "voiceId": "YV28ox2c5Cuh5rim0LrW",
+  "model": "eleven_v4_turbo",
+  "languageCode": "fr",
+  "clipCount": 289,
+  "inputCharacters": 3576,
+  "reportedCredits": 803,
+  "processing": "original synthesis output; no local audio filters"
+}
