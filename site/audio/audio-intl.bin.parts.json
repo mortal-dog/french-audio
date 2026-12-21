@@ -1,8 +1,8 @@
 {
   "blob": "audio-intl.bin",
   "voiceId": "intl",
-  "totalBytes": 187775004,
-  "sha256": "7b08a6bc23f91623bdb10a9391ef2e99cf9ddfb4de6619c7acd20fd71e9c85c4",
+  "totalBytes": 553881841,
+  "sha256": "9d18eb35e2714cfe39d4497bf38e01bc5c2d79da4ac5c19b11b20d38be452913",
   "parts": [
     {
       "name": "audio-intl.bin.000",
@@ -39,6 +39,38 @@
     {
       "name": "audio-intl.bin.008",
       "bytes": 15236
+    },
+    {
+      "name": "audio-intl.bin.009",
+      "bytes": 47185920
+    },
+    {
+      "name": "audio-intl.bin.010",
+      "bytes": 47185920
+    },
+    {
+      "name": "audio-intl.bin.011",
+      "bytes": 47185920
+    },
+    {
+      "name": "audio-intl.bin.012",
+      "bytes": 47185920
+    },
+    {
+      "name": "audio-intl.bin.013",
+      "bytes": 47185920
+    },
+    {
+      "name": "audio-intl.bin.014",
+      "bytes": 47185920
+    },
+    {
+      "name": "audio-intl.bin.015",
+      "bytes": 47185920
+    },
+    {
+      "name": "audio-intl.bin.016",
+      "bytes": 35805397
     }
   ]
 }
