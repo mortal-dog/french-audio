@@ -19,6 +19,12 @@
       "expectedIpa": "/lwɛ̃/ /wi/ /mwa/",
       "file": "loin-oui-moi.opus",
       "decision": "Owner requested the reordered IPA row with individually spoken words on 2026-12-20. Three Sadaltager takes (loin, Oui!, Moi!) joined with pauses."
+    },
+    {
+      "text": "ils",
+      "expectedIpa": "/il/",
+      "file": "ils.opus",
+      "decision": "Owner reported the standalone pronunciation error on 2026-12-23. Reuses the published Sadaltager homophone îles (recording key 13020c14dde6efb3); new ils requests from Sadaltager (twice) and Orus returned silent audio. The local phoneme recognizer decoded the old Marcel recording as i l z and the replacement as i l."
     }
   ]
 }

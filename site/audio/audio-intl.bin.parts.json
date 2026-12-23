@@ -1,8 +1,8 @@
 {
   "blob": "audio-intl.bin",
   "voiceId": "intl",
-  "totalBytes": 553881841,
-  "sha256": "9d18eb35e2714cfe39d4497bf38e01bc5c2d79da4ac5c19b11b20d38be452913",
+  "totalBytes": 553884540,
+  "sha256": "5aef9a5929f14a0a5179fab64ac96ecf14946a98ac29f1a0c112734849205d6e",
   "parts": [
     {
       "name": "audio-intl.bin.000",
@@ -71,6 +71,10 @@
     {
       "name": "audio-intl.bin.016",
       "bytes": 35805397
+    },
+    {
+      "name": "audio-intl.bin.017",
+      "bytes": 2699
     }
   ]
 }
